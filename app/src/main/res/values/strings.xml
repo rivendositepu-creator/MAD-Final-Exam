@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Academic Consultation</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="role_student">Student</string>
+    <string name="role_lecturer">Lecturer</string>
+    <string name="student_dashboard">Student Dashboard</string>
+    <string name="lecturer_dashboard">Lecturer Dashboard</string>
+    <string name="add_consultation">New Consultation</string>
+    <string name="consultation_list">Consultation Records</string>
+    <string name="student_list">Student List</string>
+    <string name="logout">Logout</string>
+    <string name="warning_no_consultation">⚠️ Reminder: You have not submitted any academic consultation record for the current semester (%1$s). Please submit a consultation record.</string>
+    <string name="success_consultation_exists">✅ You have submitted consultation record(s) for the current semester (%1$s).</string>
+</resources>

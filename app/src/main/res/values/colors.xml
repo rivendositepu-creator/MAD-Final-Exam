@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="accent">#00897B</color>
+
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_approved">#10B981</color>
+    <color name="status_rejected">#EF4444</color>
+
+    <color name="warning_bg">#FEF2F2</color>
+    <color name="warning_text">#991B1B</color>
+    <color name="warning_border">#F87171</color>
+
+    <color name="success_bg">#ECFDF5</color>
+    <color name="success_text">#065F46</color>
+    <color name="success_border">#34D399</color>
+
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_200">#E5E7EB</color>
+    <color name="gray_600">#4B5563</color>
+    <color name="gray_800">#1F2937</color>
+</resources>
